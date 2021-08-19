@@ -1,0 +1,1 @@
+Welcome to the book_C_programming_language_2ed_by_KR wiki!
